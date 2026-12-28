@@ -4,7 +4,7 @@
 
 - 🤔 Explorando novas tecnologias e desenvolvendo soluções de software.
 - 🎓 Estudando Engenharia de computação na UFPA.
-- 🌱 Aprendendo mais sobre javascript e rust.
+- 🌱 Aprendendo mais sobre javascript.
 
 ## Minhas Skills
 
@@ -14,7 +14,7 @@
 ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
 ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
 ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-![Rust](https://img.shields.io/badge/-Rust-333333?style=flat&logo=rust)
+![Nodejs](https://img.shields.io/badge/-Rust-333333?style=flat&logo=nodejs)
 
 **Utilidades**
 
