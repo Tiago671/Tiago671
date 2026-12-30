@@ -1,36 +1,53 @@
-![](https://komarev.com/ghpvc/?username=Tiago671&color=006bed)
-## Tiago Almeida
-## Sobre mim
+<div align="center">
 
-- 🤔 Explorando novas tecnologias e desenvolvendo soluções de software.
-- 🎓 Estudando Engenharia de computação na UFPA.
-- 🌱 Aprendendo mais sobre javascript.
+# Olá, eu sou o Tiago Almeida 👋
 
-## Minhas Skills
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=006BED&center=true&vCenter=true&width=500&lines=Estudante+de+Engenharia+de+Computa%C3%A7%C3%A3o;Desenvolvendo+solu%C3%A7%C3%B5es+de+software;Sempre+aprendendo+algo+novo" alt="Estudante de Engenharia de Computação" />
 
-**Aplicações e dados**
+[![Gmail](https://img.shields.io/badge/Gmail-006BED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiagocontatos2006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tiago671)
+<!-- Para ativar o LinkedIn, coloque seu link e remova os marcadores de comentário
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU-USUARIO)
+-->
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-![Nodejs](https://img.shields.io/badge/-Rust-333333?style=flat&logo=nodejs)
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=Tiago671&color=006bed&label=visitas)
 
-**Utilidades**
+</div>
 
-![Postman](https://img.shields.io/badge/-Postman-333333?style=flat&logo=postman)
+---
 
-**DevOps**
+## 🚀 Sobre mim
 
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
+- 🎓 Estudo **Engenharia de Computação** na **UFPA**
+- 🤔 Exploro novas tecnologias e desenvolvo soluções de software
+- 🌱 Atualmente aprendendo mais sobre **JavaScript**
+- 📫 Fale comigo: **tiagocontatos2006@gmail.com**
 
-**Ferramentas de desenvolvimento**
+## 🛠️ Tecnologias e ferramentas
 
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
+**Linguagens, web e dados**
 
-## Onde me encontrar
+<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,mysql" alt="JavaScript, HTML5, CSS3, Node.js e MySQL" />
 
-<!--[![Linkedin](https://img.shields.io/badge/-username-blue?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN)](LINK-DO-SEU-LINKEDIN)-->
-[![Gmail Badge](https://img.shields.io/badge/-tiagocontatos@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:tiagocontatos2006@gmail.com)](mailto:tiagocontatos2006@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/Tiago671?label=follow&style=social)](https://github.com/Tiago671)
+**Ferramentas e versionamento**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code e Postman" />
+
+<!-- Quando tiver 2 a 4 projetos para destacar, preencha e remova os marcadores de comentário
+## 📌 Projetos em destaque
+
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| [Nome](https://github.com/Tiago671/REPOSITORIO) | Uma frase sobre o problema que resolve | JavaScript, MySQL |
+-->
+
+## 📊 Atividade no GitHub
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tiago671&theme=github_dark" alt="Resumo do perfil no GitHub" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tiago671&theme=github_dark" alt="Linguagens mais usadas por repositório" />
+<img src="https://streak-stats.demolab.com/?user=Tiago671&theme=github-dark-blue&locale=pt_BR" alt="Sequência de contribuições" />
+
+</div>
