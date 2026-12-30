@@ -27,7 +27,7 @@
 
 **Linguagens, web e dados**
 
-<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,mysql" alt="JavaScript, HTML5, CSS3, Node.js e MySQL" />
+<img src="https://skillicons.dev/icons?i=js,html,css,nodejs,mysql,ts" alt="JavaScript, HTML5, CSS3, Node.js, MySQL e TypeScript" />
 
 **Ferramentas e versionamento**
 
